@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+
+# Local device memory and sample captures: personal network data, not for the repo
+data/
+samples/
+
+# Built app bundle: regenerate with mac/build.sh
+mac/Lanscape.app/
+mac/Lanscape.app.zip

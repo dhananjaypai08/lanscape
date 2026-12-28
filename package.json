@@ -1,0 +1,12 @@
+{
+  "name": "lanscape",
+  "version": "0.1.0",
+  "private": true,
+  "description": "See who is on your Wi-Fi and what your Mac is saying to the network.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}
