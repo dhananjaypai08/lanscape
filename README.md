@@ -4,6 +4,8 @@ See who is on your Wi-Fi and what your Mac is saying to the network. Runs on you
 
 It is a small Node server with a browser UI, and also ships as a native Mac app (a plain window plus a menu bar item) that runs that same server for you.
 
+![Walkthrough of Lanscape's Overview, Devices, Packets, Connections and Insights screens](docs/screenshots/demo.gif)
+
 ## Get it
 
 **Mac app.** Download `Lanscape.app.zip` from [Releases](https://github.com/dhananjaypai08/lanscape/releases/latest), unzip it, and double click `Lanscape.app`. It is not signed, so the first time, right click it and choose Open (or allow it in System Settings, Privacy and Security).
@@ -24,13 +26,25 @@ The app bundles this same server and starts it on launch, so nothing else needs 
 
 ## Screens
 
-| Screen | Shows |
-|---|---|
-| Overview | Speed, Wi-Fi quality, busiest apps and sites |
-| Devices | Everyone on the network, placed by how fast they answer. Name them, mark them as known, check their open ports |
-| Packets | Live packet list with a plain sentence, a field tree and raw bytes for each. Opens and saves `.pcap`, opens `.pcapng` |
-| Connections | Which app talks to which site, how much, and how well |
-| Insights | New devices, unencrypted traffic, old encryption, address conflicts, port scans |
+**Overview:** speed, Wi-Fi quality, busiest apps and sites.
+
+![Overview screen](docs/screenshots/overview.jpg)
+
+**Devices:** everyone on the network, placed by how fast they answer. Name them, mark them as known, check their open ports.
+
+![Devices screen](docs/screenshots/devices.jpg)
+
+**Packets:** a live packet list with a plain sentence, a field tree and raw bytes for each. Opens and saves `.pcap`, opens `.pcapng`.
+
+![Packets screen](docs/screenshots/packets.jpg)
+
+**Connections:** which app talks to which site, how much, and how well.
+
+![Connections screen](docs/screenshots/connections.jpg)
+
+**Insights:** new devices, unencrypted traffic, old encryption, address conflicts, port scans.
+
+![Insights screen](docs/screenshots/insights.jpg)
 
 Keys: `1` to `5` switch screens, `/` filters packets, arrows move through them, `Esc` closes.
 
