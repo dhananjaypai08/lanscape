@@ -2,8 +2,25 @@
 
 See who is on your Wi-Fi and what your Mac is saying to the network. Runs on your Mac, sends nothing anywhere, and needs nothing but Node 20 or newer.
 
+It is a small Node server with a browser UI, and also ships as a native Mac app (a plain window plus a menu bar item) that runs that same server for you.
+
+## Get it
+
+**Mac app.** Download `Lanscape.app.zip` from [Releases](https://github.com/dhananjaypai08/lanscape/releases/latest), unzip it, and double click `Lanscape.app`. It is not signed, so the first time, right click it and choose Open (or allow it in System Settings, Privacy and Security).
+
+**Or run it in a browser**, no download needed:
+
     npm start        then open http://127.0.0.1:4177
     npm test
+
+## Build the Mac app yourself
+
+Needs Xcode's command line tools (for `swiftc`) and `librsvg` (`brew install librsvg`) to draw the icon.
+
+    cd mac
+    ./build.sh        builds mac/Lanscape.app
+
+The app bundles this same server and starts it on launch, so nothing else needs installing.
 
 ## Screens
 
